@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv*/
+wandb/
+
+# data, checkpoints and outputs
+image/data/
+image/logs/
+image/analysis/results/
+image/src/
+text/logs/
+text/eval/results/
+*.pth
+*.pt
