@@ -2,7 +2,7 @@
 Table 3. Reads the output of analysis/closed_loop_inject.py.
 
 Left: response R vs generation steps after the injection. Maps: R vs grid offset
-from the injected cell (blank cells are unreachable under the order).
+from the injected cell (blank cells: offsets that no injection covers).
 """
 import argparse
 import os
