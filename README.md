@@ -1,6 +1,6 @@
 # Raster or Random? Let the Data Decide
 
-[Project page](https://shilianghe007.github.io/raster-or-random/)
+[arXiv](https://arxiv.org/abs/2612.26031) | [Project page](https://shilianghe007.github.io/raster-or-random/)
 
 Lianghe Shi\*, GuangChen Li\*, Huijie Zhang, Yixuan Jia, Qing Qu (University of Michigan; \* joint first authors)
 
@@ -52,7 +52,7 @@ Fixed-random is one random permutation shared by all samples (seed 42 in both fo
 @article{shi2026rasterorrandom,
   title={Raster or Random? Let the Data Decide},
   author={Shi, Lianghe and Li, GuangChen and Zhang, Huijie and Jia, Yixuan and Qu, Qing},
-  journal={arXiv preprint},
+  journal={arXiv preprint arXiv:2612.26031},
   year={2026}
 }
 ```
